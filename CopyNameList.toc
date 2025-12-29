@@ -1,0 +1,6 @@
+## Interface: 38000, 55002
+## Title: CopyNameList
+## Title-zhCN: CopyNameList 复制名字
+## Note: /nl to get full raid member name list
+## Note-zhCN: 输入 /名字 获取团员名字列表
+CopyNameList.lua
